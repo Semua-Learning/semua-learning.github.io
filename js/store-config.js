@@ -35,7 +35,7 @@ window.STORE = {
       page: "products/kemis-pumpkin-seed.html",
       freeSample: "assets/files/kemis-pumpkin-seed-FREE-SAMPLE.pdf",
       checkout: {
-        polar:  "",
+        polar:  "https://buy.polar.sh/polar_cl_eVk68ivV9c4XUvZHzrftiCeP14nmXLWy9uEOp2Unphr",
         paypal: "",
         local:  ""
       }
