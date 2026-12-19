@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semua-learning.github.io/sitemap.xml
