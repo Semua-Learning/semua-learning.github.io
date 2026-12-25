@@ -1,1 +1,0 @@
-Fonts: Andika (SIL International) and Fredoka (Milena Brandão), both under the SIL Open Font License 1.1 (https://openfontlicense.org), obtained from Google Fonts. The OFL permits embedding in commercial documents.
