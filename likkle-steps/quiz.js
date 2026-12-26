@@ -87,7 +87,7 @@
     var row = el("div", "", "row"); row.append(a, button("Try again", "choice", start));
     var parts = [h, el("p", word)];
     if (tricky.length) parts.push(el("p", "To practise: " + tricky.join(", ") + "."));
-    parts.push(el("p", "Parents: you'll see the message before it is sent. The first 15-minute check is free."), row);
+    parts.push(el("p", "Parents: you'll see the message before it is sent. Your child's first class is free."), row);
     show(parts, h);
   }
   start();
