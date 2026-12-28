@@ -11,11 +11,25 @@ window.STORE = {
     paypal: { label: "Pay with PayPal",          note: "USD",                                              enabled: false },
     local:  { label: "Pay in JMD (Jamaica)",     note: "Local payment option",                             enabled: false }
   },
+  // Limited-time offer. Shows only when enabled, a checkout link is set, and the end date has not passed.
+  offer: {
+    enabled: false,
+    productId: "little-gardeners",
+    checkout: "",
+    ends: "2027-02-01T12:00:00Z",              // 31 January has finished everywhere in the world
+    endsText: "31 January 2027",
+    buyLabel: "Get both",
+    title: "Special offer: Kemi's Pumpkin Seed free",
+    text: "Get the picture book (ages 2–5) free with Little Gardeners (ages 3–5), plus a one-page guide to the week. US$6.00 for both, instant PDF download. Kemi's book is US$4.00 on its own.",
+    badge: "Kemi's picture book free until 31 January 2027",
+    pointerId: "kemis-pumpkin-seed",
+    pointerText: "Get this book free when you buy Little Gardeners (US$6.00)."
+  },
   products: [
     {
       id: "little-gardeners",
       title: "Little Gardeners — Farm & Garden Preschool Unit",
-      short: "A complete one-week unit for ages 3–5: 5 lesson plans, 15 printables, certificate and family letter.",
+      short: "A complete one-week unit for ages 3–5: 5 lesson plans and 15 printables, including a certificate and a family letter.",
       price: "US$6.00",
       image: "assets/img/listing-01-cover.png",
       page: "products/little-gardeners.html",

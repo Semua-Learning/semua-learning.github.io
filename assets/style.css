@@ -13,3 +13,6 @@ img{max-width:100%;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#fff;border:2px solid #e8dcc0;border-radius:16px;padding:16px 20px}
 ul{padding-left:20px}footer{font-size:14px;color:#6b7a64;padding:28px 0;text-align:center;border-top:2px solid #e8dcc0;margin-top:30px}footer a{color:#4f8a3c}
 @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}h1{font-size:32px}}
+
+.offer{background:#fff4d6;border:2px solid #f0c75e;border-radius:12px;padding:10px 14px;margin:0 0 14px;line-height:1.45}
+.video{text-align:center;margin:0 0 28px}.video video{width:100%;max-width:340px;aspect-ratio:9/16;border-radius:16px;background:#eaf6ff;box-shadow:0 8px 24px rgba(0,0,0,.15)}.video p{margin:8px 0 0;font-size:15px}
