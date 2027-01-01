@@ -49,6 +49,38 @@ window.STORE = {
         paypal: "",
         local:  ""
       }
+    },
+    {
+      id: "amara-kindness-circle",
+      title: "Amara and the Kindness Circle — Story & Activity Book",
+      short: "A kindness story for ages 3–5 set in a Jamaican school yard: a 10-page illustrated story, 9 activities and 8 printables about including others.",
+      price: "US$5.00",
+      image: "assets/img/amara-book-cover.png",
+      page: "products/amara-and-the-kindness-circle.html",
+      freeSample: "assets/files/amara-kindness-circle-FREE-SAMPLE.pdf",
+      checkout: { polar: "https://buy.polar.sh/polar_cl_7vjMKqst0yy8tY8Aj7hrL2nBKi7Xem36qMRKV0FQ77E", paypal: "", local: "" }
+    },
+    {
+      id: "i-am-an-african-set",
+      title: "I Am an African — Sunda's Reading Book + Workbook Set",
+      short: "Meet Sunda, born in Jamaica, whose ancestors came from Africa. A read-aloud book and an activity workbook for ages 2–4 about heritage and pride.",
+      price: "US$5.00",
+      image: "assets/img/sunda-set-cover.png",
+      page: "products/i-am-an-african-sunda.html",
+      freeSample: "assets/files/i-am-an-african-sunda-FREE-SAMPLE.pdf",
+      checkout: { polar: "https://buy.polar.sh/polar_cl_4KQykzTZbqOW8Ytl8HMl4SacBSbahnzOan5wh0HMRDa", paypal: "", local: "" }
+    },
+    {
+      id: "i-am-an-african-reading-book", listed: false,
+      title: "Sunda's Story (Reading Book only)", short: "", price: "US$3.00",
+      image: "assets/img/sunda-set-cover.png", page: "products/i-am-an-african-sunda.html", freeSample: "assets/files/i-am-an-african-sunda-FREE-SAMPLE.pdf",
+      checkout: { polar: "https://buy.polar.sh/polar_cl_MfXpMabkomGAOoPozPfiRfybdZN1PcZc0HCzz3AzVuH", paypal: "", local: "" }
+    },
+    {
+      id: "i-am-an-african-workbook", listed: false,
+      title: "My Workbook with Sunda (Workbook only)", short: "", price: "US$3.00",
+      image: "assets/img/sunda-set-cover.png", page: "products/i-am-an-african-sunda.html", freeSample: "assets/files/i-am-an-african-sunda-FREE-SAMPLE.pdf",
+      checkout: { polar: "https://buy.polar.sh/polar_cl_orxMQkmpdzN7Iyc02BzfQgGIYfmREOQEfuEBb3d8WTs", paypal: "", local: "" }
     }
   ]
 };

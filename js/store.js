@@ -27,7 +27,7 @@
     if (p) e.innerHTML = buttons(p);
   });
   var grid = document.querySelector('[data-product-grid]');
-  if (grid) grid.innerHTML = S.products.map(function (p) {
+  if (grid) grid.innerHTML = S.products.filter(function (p) { return p.listed !== false; }).map(function (p) {
     return '<div class="card product"><a href="' + root + p.page + '"><img src="' + root + p.image + '" alt="' + p.title + '"></a>' +
       '<h3><a href="' + root + p.page + '">' + p.title + '</a></h3>' + (includedOn && p.id === I.productId ? '<p class="offer"><b>' + I.badge + '</b></p>' : '') + '<p>' + p.short + '</p><p class="price">' + p.price + '</p>' +
       '<p><a class="btn" href="' + root + p.page + '">See what\'s inside</a> <a class="btn alt" href="' + root + p.freeSample + '">Free sample</a></p></div>';
